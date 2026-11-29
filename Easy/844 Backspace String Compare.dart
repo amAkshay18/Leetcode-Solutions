@@ -17,3 +17,34 @@ class Solution {
     return result.join();
   }
 }
+
+// Solution 2
+class Solution2 {
+  bool backspaceCompare(String s, String t) {
+    List<String> sList = s.split('');
+    List<String> tList = t.split('');
+
+    processBackspaces(sList);
+
+    processBackspaces(tList);
+
+    return sList.join('') == tList.join('');
+  }
+
+  void processBackspaces(List<String> lst) {
+    int i = 0;
+    while (i < lst.length) {
+      if (lst[i] == '#') {
+        lst.removeAt(i);
+
+        if (i > 0) {
+          lst.removeAt(i - 1);
+
+          i--;
+        }
+      } else {
+        i++;
+      }
+    }
+  }
+}
