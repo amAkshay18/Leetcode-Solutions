@@ -4,6 +4,16 @@ int missingNumber(List<int> nums) {
   return sumOfnNumbers - sumOfNums;
 }
 
+// Java Solution
+// class Solution {
+// public:
+//     int missingNumber(vector<int>& nums) {
+//         int sum = 0, n = nums.size();
+//         for(auto &i : nums) sum += i;
+//         return abs(sum - (n * (n + 1)) / 2);
+//     }
+// };
+
 void main() {
   List<int> nums1 = [3, 0, 1];
   List<int> nums2 = [0, 1];
