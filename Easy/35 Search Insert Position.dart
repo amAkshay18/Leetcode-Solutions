@@ -32,3 +32,18 @@ class Solution {
 //         return start;
 //     }
 // }
+
+
+// Solution in GO
+// func searchInsert(nums []int, target int) int {
+// 	idx := 0
+
+// 	for _, v := range nums {
+// 		if v >= target {
+// 			return idx
+// 		}
+// 		idx++
+// 	}
+
+// 	return idx
+// }
